@@ -8,3 +8,4 @@ All notable changes and engineering updates are documented here.
 - `2025-10-07`: Enhance sound effects and background audio playback
 - `2025-10-08`: Introduce special food items with bonus point multipliers
 - `2025-10-08`: Implement smooth grid collision detection
+- `2025-10-16`: Refactor snake body segment linked list structure
