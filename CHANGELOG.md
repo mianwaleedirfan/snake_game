@@ -10,3 +10,4 @@ All notable changes and engineering updates are documented here.
 - `2025-10-08`: Implement smooth grid collision detection
 - `2025-10-16`: Refactor snake body segment linked list structure
 - `2025-10-19`: Refactor snake body segment linked list structure
+- `2025-11-06`: Improve game over screen UI and restart flow
