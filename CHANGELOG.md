@@ -12,3 +12,4 @@ All notable changes and engineering updates are documented here.
 - `2025-10-19`: Refactor snake body segment linked list structure
 - `2025-11-06`: Improve game over screen UI and restart flow
 - `2025-11-07`: Improve game over screen UI and restart flow
+- `2025-11-10`: Add difficulty selection menu (Easy, Medium, Hard)
