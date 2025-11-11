@@ -14,3 +14,4 @@ All notable changes and engineering updates are documented here.
 - `2025-11-07`: Improve game over screen UI and restart flow
 - `2025-11-10`: Add difficulty selection menu (Easy, Medium, Hard)
 - `2025-11-10`: Introduce special food items with bonus point multipliers
+- `2025-11-11`: Add difficulty selection menu (Easy, Medium, Hard)
