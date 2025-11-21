@@ -18,3 +18,4 @@ All notable changes and engineering updates are documented here.
 - `2025-11-11`: Add difficulty selection menu (Easy, Medium, Hard)
 - `2025-11-13`: Implement smooth grid collision detection
 - `2025-11-19`: Add difficulty selection menu (Easy, Medium, Hard)
+- `2025-11-21`: Refactor game loop and tick rate management
