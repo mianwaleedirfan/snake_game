@@ -21,3 +21,4 @@ All notable changes and engineering updates are documented here.
 - `2025-11-21`: Refactor game loop and tick rate management
 - `2025-11-21`: Add difficulty selection menu (Easy, Medium, Hard)
 - `2025-11-27`: Introduce special food items with bonus point multipliers
+- `2025-11-27`: Enhance sound effects and background audio playback
