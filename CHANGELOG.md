@@ -23,3 +23,4 @@ All notable changes and engineering updates are documented here.
 - `2025-11-27`: Introduce special food items with bonus point multipliers
 - `2025-11-27`: Enhance sound effects and background audio playback
 - `2025-12-01`: Add difficulty selection menu (Easy, Medium, Hard)
+- `2025-12-01`: Enhance sound effects and background audio playback
