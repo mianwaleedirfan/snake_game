@@ -26,3 +26,4 @@ All notable changes and engineering updates are documented here.
 - `2025-12-01`: Enhance sound effects and background audio playback
 - `2025-12-02`: Add difficulty selection menu (Easy, Medium, Hard)
 - `2025-12-12`: Refactor game loop and tick rate management
+- `2025-12-17`: Refactor snake body segment linked list structure
