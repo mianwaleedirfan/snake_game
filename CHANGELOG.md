@@ -31,3 +31,4 @@ All notable changes and engineering updates are documented here.
 - `2025-12-23`: Implement smooth grid collision detection
 - `2025-12-31`: Implement smooth grid collision detection
 - `2026-01-01`: Refactor snake body segment linked list structure
+- `2026-01-05`: Implement smooth grid collision detection
