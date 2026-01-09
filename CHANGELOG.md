@@ -35,3 +35,4 @@ All notable changes and engineering updates are documented here.
 - `2026-01-05`: Enhance sound effects and background audio playback
 - `2026-01-05`: Enhance sound effects and background audio playback
 - `2026-01-09`: Refactor snake body segment linked list structure
+- `2026-01-09`: Implement smooth grid collision detection
