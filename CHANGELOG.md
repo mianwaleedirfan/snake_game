@@ -37,3 +37,4 @@ All notable changes and engineering updates are documented here.
 - `2026-01-09`: Refactor snake body segment linked list structure
 - `2026-01-09`: Implement smooth grid collision detection
 - `2026-01-19`: Add difficulty selection menu (Easy, Medium, Hard)
+- `2026-01-19`: Add high score persistence using local JSON storage
