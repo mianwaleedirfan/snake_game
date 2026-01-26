@@ -41,3 +41,4 @@ All notable changes and engineering updates are documented here.
 - `2026-01-19`: Enhance sound effects and background audio playback
 - `2026-01-21`: Refactor snake body segment linked list structure
 - `2026-01-26`: Enhance sound effects and background audio playback
+- `2026-01-26`: Refactor snake body segment linked list structure
