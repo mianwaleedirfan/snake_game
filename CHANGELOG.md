@@ -47,3 +47,4 @@ All notable changes and engineering updates are documented here.
 - `2026-01-28`: Improve game over screen UI and restart flow
 - `2026-01-28`: Enhance sound effects and background audio playback
 - `2026-01-29`: Introduce special food items with bonus point multipliers
+- `2026-01-29`: Enhance sound effects and background audio playback
