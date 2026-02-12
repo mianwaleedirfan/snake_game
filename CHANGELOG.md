@@ -50,3 +50,4 @@ All notable changes and engineering updates are documented here.
 - `2026-01-29`: Enhance sound effects and background audio playback
 - `2026-02-04`: Improve game over screen UI and restart flow
 - `2026-02-06`: Add difficulty selection menu (Easy, Medium, Hard)
+- `2026-02-12`: Refactor game loop and tick rate management
